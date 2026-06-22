@@ -1,0 +1,40 @@
+Low-Power ALU Simulation Commands
+
+Step 1: Create folders
+
+mkdir simulation
+mkdir waveforms
+
+Step 2: Compile RTL and Testbench
+
+iverilog -o simulation/alu_sim rtl/low_power_alu.v tb/tb_low_power_alu.v
+
+Step 3: Run simulation
+
+vvp simulation/alu_sim
+
+Step 4: Open waveform in GTKWave
+
+gtkwave waveforms/low_power_alu.vcd
+
+Signals to observe in GTKWave:
+
+A
+B
+opcode
+enable
+low_power_mode
+result
+zero_flag
+carry_flag
+overflow_flag
+negative_flag
+
+Expected behavior:
+
+1. When enable = 1, ALU performs operation based on opcode.
+2. When enable = 0, output becomes zero.
+3. zero_flag becomes 1 when result is zero.
+4. carry_flag becomes 1 during carry condition.
+5. overflow_flag becomes 1 during signed overflow.
+6. negative_flag shows MSB of result.

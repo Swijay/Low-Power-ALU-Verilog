@@ -1,0 +1,41 @@
+# Simulation generated files
+*.fst
+*.out
+*.log
+*.wlf
+
+# Keep VCD file for GitHub proof
+# Do not ignore .vcd because waveform is useful for project proof
+# *.vcd
+
+# Icarus Verilog compiled simulation file
+simulation/alu_sim
+simulation/alu_sim.exe
+
+# Vivado generated files
+*.jou
+*.str
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.gen/
+*.srcs/
+*.data/
+*.os/
+
+# Yosys generated files
+*.json
+*.blif
+*.dot
+
+# Backup files
+*~
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
